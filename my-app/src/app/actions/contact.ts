@@ -1,10 +1,7 @@
 "use server";
 
 import { Resend } from "resend";
-import { parseContact } from "@/lib/parseContact";
-
-
-const resend = new Resend(process.env.RESEND_API_KEY);
+import { parseContact } from "../../lib/parseContact";
 
 export type FormState = {
   success: boolean;
@@ -29,12 +26,20 @@ export async function submitContactForm(
       return { success: false, error: first };
     }
 
-    const { name, email, message } = parsed.data;
+    const apiKey = process.env.RESEND_API_KEY?.trim();
+    const recipient = process.env.CONTACT_TO?.trim();
+    if (!apiKey || !recipient) {
+      return {
+        success: false,
+        error: "The contact form is unavailable right now. Please try again later.",
+      };
+    }
 
-    // Send email
+    const { name, email, message } = parsed.data;
+    const resend = new Resend(apiKey);
     const { error } = await resend.emails.send({
       from: process.env.CONTACT_FROM ?? "Portfolio <onboarding@resend.dev>",
-      to: [process.env.CONTACT_TO ?? "your@email.com"],
+      to: [recipient],
       subject: `New message from ${name}`,
       replyTo: email,
       text: `Name: ${name}\nEmail: ${email}\n\n${message}`,

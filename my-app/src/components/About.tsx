@@ -11,25 +11,24 @@ export default function About() {
         <div className="grid md:grid-cols-2 gap-16 items-start">
           <div className="space-y-6">
             <p>
-                I&apos;m a Computer Science student and aspiring Software Engineer with a strong background in building scalable,
-                user-friendly applications across the full stack. My journey into tech started with a fascination for solving 
-                problems and creating tools that make life easier, and it quickly grew into a career where I get to combine creativity with engineering every day.
-                What drives me most is the opportunity to learn continuously, tackle complex challenges, and turn ideas into polished products that provide real value.
+              I&apos;m pursuing a B.S. in Computer Science at the College of Staten Island, with an expected
+              graduation date of December 2026. At the New York City Office of Management and Budget,
+              I help build AIMS, a platform for assessing municipal assets and reporting on the city&apos;s portfolio.
             </p>
             <p>
-                Right now, I&apos;m focused on sharpening my expertise in modern web technologies like Next.js, React, and Node.js, while also diving deeper into system design
-                and performance optimization. 
-                My current goal is to contribute to impactful projects, whether that&apos;s helping teams build easy-to-use user experiences or dependable back-end systems. 
-                Beyond coding, I&apos;m motivated by collaboration, mentorship, and the chance to grow both as a developer and as a problem-solver.
+              I completed the CUNY Tech Prep Data Science Fellowship, where I built machine learning
+              workflows in Python and SQL. Since 2024, I&apos;ve volunteered as an academic tutor in the
+              College of Staten Island Computer Science Club, helping students with data structures,
+              algorithms, and technical interviews.
             </p>
             <div className="flex gap-6 pt-4">
-              <a href="https://github.com/HamzahM03" className="text-gray-400 hover:text-black" target="_blank"><SiGithub size={20} /></a>
-              <a href="https://www.linkedin.com/in/hamzah-marie-4270621b5/" className="text-gray-400 hover:text-black" target="_blank"><SiLinkedin size={20} /></a>
-              <a href="#contact" className="text-gray-400 hover:text-black"><Mail size={20} /></a>
+              <a href="https://github.com/HamzahM03" aria-label="GitHub" className="text-gray-400 hover:text-black" target="_blank" rel="noreferrer"><SiGithub size={20} /></a>
+              <a href="https://www.linkedin.com/in/hamzah-marie-4270621b5/" aria-label="LinkedIn" className="text-gray-400 hover:text-black" target="_blank" rel="noreferrer"><SiLinkedin size={20} /></a>
+              <a href="#contact" aria-label="Contact" className="text-gray-400 hover:text-black"><Mail size={20} /></a>
             </div>
           </div>
           <div className="relative h-80 md:h-[28rem] rounded-lg overflow-hidden border">
-            <Image src="/coding-ctp-img.jpg" alt="Coding at CTP" fill className="object-cover object-[50%_35%]" priority />
+            <Image src="/coding-ctp-img.jpg" alt="Hamzah coding at CUNY Tech Prep" fill className="object-cover object-[50%_35%]" sizes="(min-width: 1024px) 416px, (min-width: 768px) 50vw, 100vw" />
           </div>
         </div>
       </div>

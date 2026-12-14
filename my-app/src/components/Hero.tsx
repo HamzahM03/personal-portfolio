@@ -1,8 +1,12 @@
 import { Download } from "lucide-react"
 import Image from "next/image"
-import { Outfit } from "next/font/google"
-const outfit = Outfit({ subsets: ["latin"], weight: ["300","400","500","700"] })
+import localFont from "next/font/local"
 import Section from "./Section"
+
+const outfit = localFont({
+  src: "../fonts/Outfit.ttf",
+  weight: "100 900",
+})
 
 export default function Hero() {
   return (
@@ -23,7 +27,7 @@ export default function Hero() {
           Hi, I&apos;m <span className="font-semibold">Hamzah Marie</span>
         </h1>
         <p className="text-xl md:text-2xl text-gray-600 mb-12 max-w-2xl mx-auto text-center font-light leading-relaxed">
-          CS student & full-stack developer (Next.js/TypeScript) building fast, accessible web apps.
+          Computer science student and software development intern at NYC OMB, building APIs and data tools for municipal asset management.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a

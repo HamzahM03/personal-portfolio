@@ -2,10 +2,12 @@ import Section from "./Section"
 
 export default function Skills() {
   const skills = {
-    Languages: ["JavaScript", "TypeScript", "Python", "C++"],
-    Frontend: ["React", "Next.js", "Bootstrap", "Tailwind CSS"],
-    Backend: ["Node.js", "Express", "Supabase", "Prisma", "PostgreSQL", "MongoDB"],
-    Tools: ["Git", "Vercel", "Postman"],
+    Languages: ["Python", "C++", "SQL", "JavaScript", "TypeScript", "HTML/CSS"],
+    Frameworks: ["FastAPI", "HTMX", "Jinja2", "React", "Next.js", "Node.js", "Express.js"],
+    Databases: ["PostgreSQL", "SQL Server", "DuckDB", "MongoDB"],
+    Tools: ["Git", "GitHub Actions", "AWS S3", "Linux", "Postman", "Pytest"],
+    "Data & AI": ["pandas", "NumPy", "TF-IDF", "Model evaluation", "GitHub Copilot", "OpenAI Codex"],
+    Certifications: ["Anthropic AI Fluency", "Claude 101"],
   };
 
   return (
@@ -15,7 +17,7 @@ export default function Skills() {
           Skills & Technologies
         </h2>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
           {Object.entries(skills).map(([title, items]) => (
             <div key={title}>
               <h3 className="text-lg font-medium mb-4">{title}</h3>
